@@ -13,8 +13,6 @@
 >
 > **조은서 담당 코드:** `rag/r1/`(현재 공고 원문 검색), `rag/common/`(RAG 공통 규칙·누출 방지), `agent/flow/guards.py`의 지역 제한 가드, `score_update/`(적합도 배점 갱신, 확장 과제)
 >
-> 1차 버전(CrewAI): https://github.com/eunseo-cho0426/lg-bid-automation
->
 > 실행에 필요한 API 키 등은 저장소에 없으며, `.env.example`을 참고해 `.env` 파일을 따로 만들어 넣어야 합니다.
 
 # lg-bid-rag
